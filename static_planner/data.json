@@ -2,32 +2,32 @@
   "characters": [
     {
       "id": 19,
-      "ilvl": "1790",
+      "ilvl": "1790.83",
       "ign": "Miysu",
       "class": "Deathblade",
       "static": "megu",
       "role": "dps",
-      "cp": "8651.73",
+      "cp": "8854.86",
       "party": "2"
     },
     {
       "id": 20,
-      "ilvl": "1770",
+      "ilvl": "1770.83",
       "ign": "Mochies",
       "class": "Wildsoul",
       "static": "megu",
       "role": "dps",
-      "cp": "5807.88",
+      "cp": "5884.68",
       "party": "2"
     },
     {
       "id": 21,
-      "ilvl": "1775",
+      "ilvl": "1775.83",
       "ign": "Teases",
       "class": "Deathblade",
       "static": "megu",
       "role": "dps",
-      "cp": "6632.92",
+      "cp": "6826.61",
       "party": "2"
     },
     {
@@ -37,7 +37,7 @@
       "class": "Artist",
       "static": "megu",
       "role": "sup",
-      "cp": "5631.48",
+      "cp": "5914.54",
       "party": "2"
     },
     {
@@ -47,7 +47,7 @@
       "class": "Deathblade",
       "static": "megu",
       "role": "dps",
-      "cp": "6399.13",
+      "cp": "6575.39",
       "party": "2"
     },
     {
@@ -57,7 +57,7 @@
       "class": "Aeromancer",
       "static": "nichi",
       "role": "dps",
-      "cp": "6550.19",
+      "cp": "6675.06",
       "party": "2"
     },
     {
@@ -67,7 +67,7 @@
       "class": "Artist",
       "static": "nichi",
       "role": "sup",
-      "cp": "8773.22",
+      "cp": "9005.49",
       "party": "2"
     },
     {
@@ -77,7 +77,7 @@
       "class": "Wildsoul",
       "static": "nichi",
       "role": "dps",
-      "cp": "5874.32",
+      "cp": "5961.18",
       "party": "2"
     },
     {
@@ -87,7 +87,7 @@
       "class": "Artist",
       "static": "nichi",
       "role": "sup",
-      "cp": "6669.4",
+      "cp": "6807.85",
       "party": "2"
     },
     {
@@ -97,57 +97,7 @@
       "class": "Artist",
       "static": "nichi",
       "role": "sup",
-      "cp": "5733.51",
-      "party": "2"
-    },
-    {
-      "id": 43,
-      "ilvl": "1784.17",
-      "ign": "Lunaeix",
-      "class": "Souleater",
-      "static": "Erik",
-      "role": "dps",
-      "cp": "7626.1",
-      "party": "2"
-    },
-    {
-      "id": 45,
-      "ilvl": "1770",
-      "ign": "Matryarchx",
-      "class": "Valkyrie",
-      "static": "Erik",
-      "role": "sup",
-      "cp": "4725.63",
-      "party": "2"
-    },
-    {
-      "id": 46,
-      "ilvl": "1773.33",
-      "ign": "Banishx",
-      "class": "Guardianknight",
-      "static": "Erik",
-      "role": "dps",
-      "cp": "5814.51",
-      "party": "2"
-    },
-    {
-      "id": 47,
-      "ilvl": "1770",
-      "ign": "Anihilix",
-      "class": "Scrapper",
-      "static": "Erik",
-      "role": "dps",
-      "cp": "4935.72",
-      "party": "2"
-    },
-    {
-      "id": 48,
-      "ilvl": "1770",
-      "ign": "Astharothx",
-      "class": "Shadowhunter",
-      "static": "Erik",
-      "role": "dps",
-      "cp": "4600.93",
+      "cp": "5896.91",
       "party": "2"
     },
     {
@@ -157,7 +107,7 @@
       "class": "Breaker",
       "static": "Frost",
       "role": "dps",
-      "cp": "8049.1",
+      "cp": "8112.46",
       "party": "1"
     },
     {
@@ -207,7 +157,7 @@
       "class": "Guardianknight",
       "static": "Aish",
       "role": "dps",
-      "cp": "4768.08",
+      "cp": "4918.96",
       "party": "1"
     },
     {
@@ -217,7 +167,7 @@
       "class": "Valkyrie",
       "static": "Aish",
       "role": "sup",
-      "cp": "5680.46",
+      "cp": "5724.47",
       "party": "1"
     },
     {
@@ -227,7 +177,7 @@
       "class": "Valkyrie",
       "static": "Aish",
       "role": "sup",
-      "cp": "8108.44",
+      "cp": "8248.86",
       "party": "1"
     },
     {
@@ -237,7 +187,7 @@
       "class": "Souleater",
       "static": "Aish",
       "role": "dps",
-      "cp": "4932.43",
+      "cp": "5016.37",
       "party": "1"
     },
     {
@@ -247,7 +197,7 @@
       "class": "Artist",
       "static": "Aish",
       "role": "sup",
-      "cp": "3889.68",
+      "cp": "3916.94",
       "party": "1"
     },
     {
@@ -267,7 +217,7 @@
       "class": "Artillerist",
       "static": "Cheangiv",
       "role": "dps",
-      "cp": "8781.9",
+      "cp": "9154.91",
       "party": "1"
     },
     {
@@ -277,7 +227,7 @@
       "class": "Breaker",
       "static": "Cheangiv",
       "role": "dps",
-      "cp": "5899.91",
+      "cp": "5952.56",
       "party": "1"
     },
     {
@@ -287,17 +237,17 @@
       "class": "Artillerist",
       "static": "Cheangiv",
       "role": "dps",
-      "cp": "6882.89",
+      "cp": "6956.23",
       "party": "1"
     },
     {
       "id": 64,
-      "ilvl": "1770",
+      "ilvl": "1770.83",
       "ign": "Zenlong",
       "class": "Striker",
       "static": "Cheangiv",
       "role": "dps",
-      "cp": "6126.8",
+      "cp": "6246.32",
       "party": "1"
     },
     {
@@ -307,7 +257,7 @@
       "class": "Sharpshooter",
       "static": "Cheangiv",
       "role": "dps",
-      "cp": "6184.4",
+      "cp": "6324.85",
       "party": "1"
     },
     {
@@ -317,7 +267,7 @@
       "class": "Machinist",
       "static": "Cheangiv",
       "role": "dps",
-      "cp": "4770.57",
+      "cp": "4373.46",
       "party": "1"
     },
     {
@@ -327,7 +277,7 @@
       "class": "Scrapper",
       "static": "Shizu",
       "role": "dps",
-      "cp": "8018.8",
+      "cp": "8183.45",
       "party": "1"
     },
     {
@@ -337,7 +287,7 @@
       "class": "Glaivier",
       "static": "Shizu",
       "role": "dps",
-      "cp": "5223.1",
+      "cp": "5223.12",
       "party": "1"
     },
     {
@@ -347,7 +297,7 @@
       "class": "Berserker",
       "static": "Shizu",
       "role": "dps",
-      "cp": "5348.06",
+      "cp": "5348.07",
       "party": "1"
     },
     {
@@ -357,7 +307,7 @@
       "class": "Deathblade",
       "static": "Shizu",
       "role": "dps",
-      "cp": "4919.58",
+      "cp": "4924.51",
       "party": "1"
     },
     {
@@ -367,7 +317,7 @@
       "class": "Bard",
       "static": "Shizu",
       "role": "sup",
-      "cp": "4603.76",
+      "cp": "4697.76",
       "party": "1"
     },
     {
@@ -377,7 +327,7 @@
       "class": "Gunslinger",
       "static": "Shizu",
       "role": "dps",
-      "cp": "5115.16",
+      "cp": "5278.44",
       "party": "1"
     },
     {
@@ -387,7 +337,7 @@
       "class": "Bard",
       "static": "nichi",
       "role": "sup",
-      "cp": "5043.25",
+      "cp": "5289.16",
       "party": "2"
     },
     {
@@ -397,17 +347,7 @@
       "class": "Dimensionalist",
       "static": "megu",
       "role": "dps",
-      "cp": "5755.1",
-      "party": "2"
-    },
-    {
-      "id": 87,
-      "ilvl": "1755.83",
-      "ign": "Solyx",
-      "class": "Souleater",
-      "static": "Erik",
-      "role": "dps",
-      "cp": "4803.87",
+      "cp": "5885.79",
       "party": "2"
     },
     {
@@ -422,22 +362,22 @@
     },
     {
       "id": 89,
-      "ilvl": "1789.17",
+      "ilvl": "1790",
       "ign": "Xÿro",
       "class": "Breaker",
       "static": "Malice",
       "role": "dps",
-      "cp": "8506.97",
+      "cp": "8647.84",
       "party": "2"
     },
     {
       "id": 90,
-      "ilvl": "1770",
+      "ilvl": "1770.83",
       "ign": "Dràgonhaze",
       "class": "Guardianknight",
       "static": "Malice",
       "role": "dps",
-      "cp": "5551.57",
+      "cp": "5563.21",
       "party": "2"
     },
     {
@@ -447,17 +387,17 @@
       "class": "Breaker",
       "static": "Malice",
       "role": "dps",
-      "cp": "6801.23",
+      "cp": "6818.08",
       "party": "2"
     },
     {
       "id": 92,
-      "ilvl": "1753.33",
+      "ilvl": "1770",
       "ign": "Blàdehaze",
       "class": "Deathblade",
       "static": "Malice",
       "role": "dps",
-      "cp": "4412.23",
+      "cp": "4827.01",
       "party": "2"
     },
     {
@@ -467,7 +407,7 @@
       "class": "Dimensionalist",
       "static": "Malice",
       "role": "dps",
-      "cp": "5310.48",
+      "cp": "5345.82",
       "party": "2"
     },
     {
@@ -477,7 +417,67 @@
       "class": "Breaker",
       "static": "Malice",
       "role": "dps",
-      "cp": "7070.13",
+      "cp": "7070.15",
+      "party": "2"
+    },
+    {
+      "id": 95,
+      "ilvl": "1797.5",
+      "cp": "9028.04",
+      "ign": "Myguu",
+      "class": "Summoner",
+      "static": "Mygu",
+      "role": "dps",
+      "party": "2"
+    },
+    {
+      "id": 96,
+      "ilvl": "1780",
+      "cp": "6799.55",
+      "ign": "Mygu",
+      "class": "Paladin",
+      "static": "Mygu",
+      "role": "sup",
+      "party": "2"
+    },
+    {
+      "id": 97,
+      "ilvl": "1785",
+      "cp": "7914.63",
+      "ign": "Myguuu",
+      "class": "Arcanist",
+      "static": "Mygu",
+      "role": "dps",
+      "party": "2"
+    },
+    {
+      "id": 98,
+      "ilvl": "1780.83",
+      "cp": "7624.94",
+      "ign": "Mærtin",
+      "class": "Gunslinger",
+      "static": "Mygu",
+      "role": "dps",
+      "party": "2"
+    },
+    {
+      "id": 99,
+      "ilvl": "1771.67",
+      "cp": "6392.95",
+      "ign": "Mychou",
+      "class": "Soulfist",
+      "static": "Mygu",
+      "role": "dps",
+      "party": "2"
+    },
+    {
+      "id": 100,
+      "ilvl": "1771.67",
+      "cp": "5698.69",
+      "ign": "Mygoon",
+      "class": "Deadeye",
+      "static": "Mygu",
+      "role": "dps",
       "party": "2"
     }
   ],
@@ -491,7 +491,7 @@
       ],
       [
         19,
-        43,
+        95,
         89,
         26
       ]
@@ -507,7 +507,7 @@
         23,
         25,
         90,
-        45
+        96
       ]
     ],
     "belgardin-3": [
@@ -518,7 +518,7 @@
         50
       ],
       [
-        46,
+        98,
         86,
         91,
         30
@@ -532,7 +532,7 @@
         60
       ],
       [
-        47,
+        100,
         21,
         93,
         29
@@ -547,7 +547,7 @@
       ],
       [
         28,
-        48,
+        99,
         94,
         22
       ]
@@ -561,7 +561,7 @@
       ],
       [
         20,
-        87,
+        97,
         92,
         85
       ]
@@ -569,7 +569,7 @@
     "serca-1": [
       [
         23,
-        87,
+        97,
         89,
         30
       ]
@@ -577,7 +577,7 @@
     "serca-2": [
       [
         21,
-        46,
+        98,
         91,
         26
       ]
@@ -587,13 +587,13 @@
         86,
         28,
         92,
-        45
+        96
       ]
     ],
     "serca-4": [
       [
         20,
-        47,
+        95,
         90,
         85
       ]
@@ -601,7 +601,7 @@
     "serca-5": [
       [
         25,
-        43,
+        99,
         93,
         22
       ]
@@ -609,7 +609,7 @@
     "serca-6": [
       [
         19,
-        48,
+        100,
         94,
         29
       ]
@@ -617,7 +617,7 @@
     "cathedral-1": [
       [
         23,
-        87,
+        97,
         89,
         30
       ]
@@ -625,7 +625,7 @@
     "cathedral-2": [
       [
         21,
-        46,
+        98,
         91,
         26
       ]
@@ -635,13 +635,13 @@
         86,
         28,
         92,
-        45
+        96
       ]
     ],
     "cathedral-4": [
       [
         20,
-        47,
+        95,
         90,
         85
       ]
@@ -649,7 +649,7 @@
     "cathedral-5": [
       [
         25,
-        43,
+        99,
         93,
         22
       ]
@@ -657,7 +657,7 @@
     "cathedral-6": [
       [
         19,
-        48,
+        100,
         94,
         29
       ]
@@ -798,11 +798,9 @@
     "serca-party1-6__0__3",
     "belgardin-2__1__0",
     "belgardin-2__1__2",
-    "belgardin-2__1__3",
     "belgardin-2__1__1",
     "belgardin-1__0__1",
     "belgardin-1__0__3",
-    "belgardin-1__1__1",
     "belgardin-1__1__3",
     "belgardin-1__1__2",
     "belgardin-1__1__0",
@@ -811,23 +809,52 @@
     "belgardin-3__1__3",
     "belgardin-3__1__1",
     "belgardin-3__1__2",
-    "belgardin-3__1__0",
     "belgardin-6__1__2",
     "belgardin-6__1__0",
-    "belgardin-6__1__1",
     "belgardin-6__1__3",
     "belgardin-6__0__0",
     "belgardin-6__0__1",
     "belgardin-4__1__1",
-    "belgardin-4__1__0",
     "belgardin-5__1__2",
     "belgardin-5__1__0",
     "belgardin-4__1__2",
-    "belgardin-5__1__1",
     "belgardin-5__1__3",
     "belgardin-6__0__3",
     "belgardin-6__0__2",
     "belgardin-3__0__1",
-    "belgardin-3__0__0"
+    "belgardin-3__0__0",
+    "belgardin-1__1__1",
+    "belgardin-4__0__2",
+    "belgardin-4__0__0",
+    "belgardin-4__0__1",
+    "belgardin-4__0__3",
+    "belgardin-4__1__3",
+    "belgardin-5__0__1",
+    "belgardin-5__0__3",
+    "belgardin-5__0__2",
+    "belgardin-3__0__3",
+    "belgardin-3__0__2",
+    "belgardin-2__0__3",
+    "belgardin-2__0__1",
+    "belgardin-2__0__0",
+    "belgardin-2__0__2",
+    "serca-1__0__3",
+    "serca-1__0__2",
+    "serca-1__0__0",
+    "serca-2__0__0",
+    "serca-2__0__2",
+    "serca-2__0__3",
+    "serca-3__0__2",
+    "serca-3__0__0",
+    "serca-3__0__1",
+    "serca-6__0__2",
+    "serca-6__0__0",
+    "serca-6__0__3",
+    "serca-5__0__3",
+    "serca-5__0__2",
+    "serca-5__0__0",
+    "serca-4__0__0",
+    "serca-4__0__2",
+    "serca-4__0__3"
   ]
 }
