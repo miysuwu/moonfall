@@ -421,62 +421,62 @@
       "party": "2"
     },
     {
-      "id": 95,
-      "ilvl": "1797.5",
-      "cp": "9028.04",
-      "ign": "Myguu",
-      "class": "Summoner",
-      "static": "Mygu",
+      "id": 101,
+      "ilvl": "1790",
+      "cp": "7891.47",
+      "ign": "Tarotbabe",
+      "class": "Arcanist",
+      "static": "Daylton",
       "role": "dps",
       "party": "2"
     },
     {
-      "id": 96,
-      "ilvl": "1780",
-      "cp": "6799.55",
-      "ign": "Mygu",
-      "class": "Paladin",
-      "static": "Mygu",
+      "id": 102,
+      "ilvl": "1772.5",
+      "cp": "5807.43",
+      "ign": "Shivria",
+      "class": "Reaper",
+      "static": "Daylton",
+      "role": "dps",
+      "party": "2"
+    },
+    {
+      "id": 103,
+      "ilvl": "1772.5",
+      "cp": "5295.61",
+      "ign": "Heavenlytunes",
+      "class": "Bard",
+      "static": "Daylton",
       "role": "sup",
       "party": "2"
     },
     {
-      "id": 97,
-      "ilvl": "1785",
-      "cp": "7914.63",
-      "ign": "Myguuu",
-      "class": "Arcanist",
-      "static": "Mygu",
+      "id": 104,
+      "ilvl": "1772.5",
+      "cp": "5820.98",
+      "ign": "Gladeia",
+      "class": "Deathblade",
+      "static": "Daylton",
       "role": "dps",
       "party": "2"
     },
     {
-      "id": 98,
-      "ilvl": "1780.83",
-      "cp": "7624.94",
-      "ign": "Mærtin",
-      "class": "Gunslinger",
-      "static": "Mygu",
+      "id": 105,
+      "ilvl": "1772.5",
+      "cp": "5795.9",
+      "ign": "Dragoonqueen",
+      "class": "Guardianknight",
+      "static": "Daylton",
       "role": "dps",
       "party": "2"
     },
     {
-      "id": 99,
+      "id": 108,
       "ilvl": "1771.67",
-      "cp": "6392.95",
-      "ign": "Mychou",
-      "class": "Soulfist",
-      "static": "Mygu",
-      "role": "dps",
-      "party": "2"
-    },
-    {
-      "id": 100,
-      "ilvl": "1771.67",
-      "cp": "5698.69",
-      "ign": "Mygoon",
-      "class": "Deadeye",
-      "static": "Mygu",
+      "cp": "4773.77",
+      "ign": "Breakger",
+      "class": "Breaker",
+      "static": "Daylton",
       "role": "dps",
       "party": "2"
     }
@@ -491,7 +491,7 @@
       ],
       [
         19,
-        95,
+        101,
         89,
         26
       ]
@@ -505,9 +505,9 @@
       ],
       [
         23,
-        25,
+        28,
         90,
-        96
+        103
       ]
     ],
     "belgardin-3": [
@@ -518,7 +518,7 @@
         50
       ],
       [
-        98,
+        104,
         86,
         91,
         30
@@ -532,7 +532,7 @@
         60
       ],
       [
-        100,
+        108,
         21,
         93,
         29
@@ -546,10 +546,10 @@
         71
       ],
       [
-        28,
-        99,
-        94,
-        22
+        85,
+        105,
+        92,
+        20
       ]
     ],
     "belgardin-6": [
@@ -560,106 +560,106 @@
         59
       ],
       [
-        20,
-        97,
-        92,
-        85
+        25,
+        102,
+        94,
+        22
       ]
     ],
     "serca-1": [
       [
-        23,
-        97,
+        19,
+        101,
         89,
-        30
+        26
       ]
     ],
     "serca-2": [
       [
-        21,
-        98,
-        91,
-        26
+        86,
+        102,
+        92,
+        29
       ]
     ],
     "serca-3": [
       [
-        86,
-        28,
-        92,
-        96
+        25,
+        108,
+        90,
+        22
       ]
     ],
     "serca-4": [
       [
         20,
-        95,
-        90,
-        85
+        104,
+        91,
+        30
       ]
     ],
     "serca-5": [
       [
-        25,
-        99,
+        21,
+        28,
         93,
-        22
+        103
       ]
     ],
     "serca-6": [
       [
-        19,
-        100,
+        23,
+        105,
         94,
-        29
+        85
       ]
     ],
     "cathedral-1": [
       [
-        23,
-        97,
+        19,
+        101,
         89,
-        30
+        26
       ]
     ],
     "cathedral-2": [
       [
-        21,
-        98,
-        91,
-        26
+        86,
+        102,
+        92,
+        29
       ]
     ],
     "cathedral-3": [
       [
-        86,
-        28,
-        92,
-        96
+        25,
+        108,
+        90,
+        22
       ]
     ],
     "cathedral-4": [
       [
         20,
-        95,
-        90,
-        85
+        104,
+        91,
+        30
       ]
     ],
     "cathedral-5": [
       [
-        25,
-        99,
+        21,
+        28,
         93,
-        22
+        103
       ]
     ],
     "cathedral-6": [
       [
-        19,
-        100,
+        23,
+        105,
         94,
-        29
+        85
       ]
     ],
     "serca-party1-1": [
@@ -798,7 +798,6 @@
     "serca-party1-6__0__3",
     "belgardin-2__1__0",
     "belgardin-2__1__2",
-    "belgardin-2__1__1",
     "belgardin-1__0__1",
     "belgardin-1__0__3",
     "belgardin-1__1__3",
@@ -809,21 +808,14 @@
     "belgardin-3__1__3",
     "belgardin-3__1__1",
     "belgardin-3__1__2",
-    "belgardin-6__1__2",
-    "belgardin-6__1__0",
-    "belgardin-6__1__3",
     "belgardin-6__0__0",
     "belgardin-6__0__1",
     "belgardin-4__1__1",
-    "belgardin-5__1__2",
-    "belgardin-5__1__0",
     "belgardin-4__1__2",
-    "belgardin-5__1__3",
     "belgardin-6__0__3",
     "belgardin-6__0__2",
     "belgardin-3__0__1",
     "belgardin-3__0__0",
-    "belgardin-1__1__1",
     "belgardin-4__0__2",
     "belgardin-4__0__0",
     "belgardin-4__0__1",
@@ -838,23 +830,12 @@
     "belgardin-2__0__1",
     "belgardin-2__0__0",
     "belgardin-2__0__2",
-    "serca-1__0__3",
-    "serca-1__0__2",
-    "serca-1__0__0",
-    "serca-2__0__0",
-    "serca-2__0__2",
-    "serca-2__0__3",
-    "serca-3__0__2",
-    "serca-3__0__0",
-    "serca-3__0__1",
-    "serca-6__0__2",
-    "serca-6__0__0",
-    "serca-6__0__3",
-    "serca-5__0__3",
-    "serca-5__0__2",
-    "serca-5__0__0",
-    "serca-4__0__0",
-    "serca-4__0__2",
-    "serca-4__0__3"
+    "belgardin-3__1__0",
+    "cathedral-1__0__2",
+    "cathedral-1__0__0",
+    "cathedral-1__0__1",
+    "cathedral-1__0__3",
+    "cathedral-6__0__2",
+    "cathedral-6__0__3"
   ]
 }
