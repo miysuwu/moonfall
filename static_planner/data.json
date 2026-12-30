@@ -504,10 +504,10 @@
         56
       ],
       [
-        23,
-        28,
-        90,
-        103
+        20,
+        105,
+        92,
+        85
       ]
     ],
     "belgardin-3": [
@@ -532,10 +532,10 @@
         60
       ],
       [
-        108,
-        21,
-        93,
-        29
+        23,
+        28,
+        90,
+        103
       ]
     ],
     "belgardin-5": [
@@ -546,10 +546,10 @@
         71
       ],
       [
-        85,
-        105,
-        92,
-        20
+        108,
+        21,
+        93,
+        29
       ]
     ],
     "belgardin-6": [
@@ -576,10 +576,10 @@
     ],
     "serca-2": [
       [
-        86,
+        20,
         102,
         92,
-        29
+        30
       ]
     ],
     "serca-3": [
@@ -592,10 +592,10 @@
     ],
     "serca-4": [
       [
-        20,
+        86,
         104,
         91,
-        30
+        29
       ]
     ],
     "serca-5": [
@@ -624,10 +624,10 @@
     ],
     "cathedral-2": [
       [
-        86,
+        20,
         102,
         92,
-        29
+        30
       ]
     ],
     "cathedral-3": [
@@ -640,10 +640,10 @@
     ],
     "cathedral-4": [
       [
-        20,
+        86,
         104,
         91,
-        30
+        29
       ]
     ],
     "cathedral-5": [
@@ -796,8 +796,6 @@
     "serca-party1-6__0__0",
     "serca-party1-6__0__1",
     "serca-party1-6__0__3",
-    "belgardin-2__1__0",
-    "belgardin-2__1__2",
     "belgardin-1__0__1",
     "belgardin-1__0__3",
     "belgardin-1__1__3",
@@ -805,13 +803,8 @@
     "belgardin-1__1__0",
     "belgardin-1__0__2",
     "belgardin-1__0__0",
-    "belgardin-3__1__3",
-    "belgardin-3__1__1",
-    "belgardin-3__1__2",
     "belgardin-6__0__0",
     "belgardin-6__0__1",
-    "belgardin-4__1__1",
-    "belgardin-4__1__2",
     "belgardin-6__0__3",
     "belgardin-6__0__2",
     "belgardin-3__0__1",
@@ -820,7 +813,6 @@
     "belgardin-4__0__0",
     "belgardin-4__0__1",
     "belgardin-4__0__3",
-    "belgardin-4__1__3",
     "belgardin-5__0__1",
     "belgardin-5__0__3",
     "belgardin-5__0__2",
@@ -830,7 +822,6 @@
     "belgardin-2__0__1",
     "belgardin-2__0__0",
     "belgardin-2__0__2",
-    "belgardin-3__1__0",
     "cathedral-1__0__2",
     "cathedral-1__0__0",
     "cathedral-1__0__1",
